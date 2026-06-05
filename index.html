@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Angamarca Chamba Abogados</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            background-color: #f8f9fb;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+            url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f') center/cover;
+            height: 90vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            background: rgba(0,0,0,0.8);
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            border-bottom: 2px solid #c9a96e;
+        }
+
+        section {
+            padding: 60px 10%;
+        }
+
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #c9a96e;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: #1a1a1a;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .contact a:hover {
+            background: #c9a96e;
+        }
+
+        footer {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <header id="inicio">
+        <h1>Angamarca Chamba Abogados</h1>
+        <p>Compromiso, ética y defensa legal estratégica</p>
+    </header>
+
+    <section id="nosotros" class="about">
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216">
+        <div class="about-text">
+            <h2>Sobre Nosotros</h2>
+            <p>
+                En Angamarca Chamba Abogados brindamos asesoría jurídica integral con un enfoque profesional, ético y humano.
+                Nuestro compromiso es proteger tus derechos y ofrecer soluciones legales efectivas.
+            </p>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Derecho Civil</h3>
+                <p>Contratos, obligaciones, bienes y asesoría general.</p>
+            </div>
+
+            <div class="card">
+                <h3>Derecho Familiar</h3>
+                <p>Pensiones alimenticias, divorcios y tenencia.</p>
+            </div>
+
+            <div class="card">
+                <h3>Derecho Laboral</h3>
+                <p>Despidos, liquidaciones y defensa del trabajador.</p>
+            </div>
+
+            <div class="card">
+                <h3>Defensa Legal</h3>
+                <p>Patrocinio en procesos judiciales y administrativos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact">
+        <h2>Contacto</h2>
+        <p>Agenda tu consulta con nosotros</p>
+        <a href="#">WhatsApp</a>
+    </section>
+
+    <footer>
+        <p>© 2026 Angamarca Chamba Abogados - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
